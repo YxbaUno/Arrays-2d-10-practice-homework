@@ -6,7 +6,7 @@ public class Shopping {
         int sum = 0;
         double average = 0;
         for (int i = 0; i < val.length; i++) {
-            System.out.println("Enter price of " + i + " item");
+            System.out.println("Enter price of " + (i + 1) + " item");
             val[i] = sc.nextInt();
             sum += val[i];
         }
